@@ -15,6 +15,25 @@ plugins=(
 )
 source $ZSH/oh-my-zsh.sh
 
+# Git shortcuts
+function gac() {
+    if [[ $# -ne 1 || -z $1 ]]; then
+        print -u2 'Usage: gac "commit message"'
+        return 2
+    fi
+
+    git add -A && git commit -m "$1"
+}
+
+function gacp() {
+    if [[ $# -ne 1 || -z $1 ]]; then
+        print -u2 'Usage: gacp "commit message"'
+        return 2
+    fi
+
+    gac "$1" && git push
+}
+
 # ==========================================
 # Starship - Theme
 # ==========================================

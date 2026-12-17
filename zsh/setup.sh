@@ -43,6 +43,11 @@ sudo apt-get install -y \
     xz-utils \
     tk-dev \
 
+git config --global push.autoSetupRemote true
+git config --global init.defaultBranch main
+git config --global user.name "cdglissov"
+git config --global user.email "26111251+cdglissov@users.noreply.github.com"
+
 # ==========================================
 # Oh My Zsh
 # ==========================================
