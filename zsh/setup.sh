@@ -105,11 +105,14 @@ export NVM_DIR="$HOME/.nvm"
 
 if [[ ! -s "$NVM_DIR/nvm.sh" ]]; then
     curl -fsSL \
-        https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.8/install.sh |
+        https://raw.githubusercontent.com/nvm-sh/nvm/v0.42.0/install.sh |
         PROFILE=/dev/null NVM_DIR="$NVM_DIR" bash
 else
     echo "nvm already installed. Skipping."
 fi
+
+nvm install --lts
+nvm use --lts
 
 # ==========================================
 # SSH / Keychain
