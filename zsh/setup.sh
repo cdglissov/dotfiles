@@ -46,7 +46,7 @@ git config --global push.autoSetupRemote true
 git config --global init.defaultBranch main
 git config --global user.name "cdglissov"
 git config --global user.email "26111251+cdglissov@users.noreply.github.com"
-git config --global pull.ff only
+git config --global pull.rebase false
 
 # ==========================================
 # Oh My Zsh

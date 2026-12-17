@@ -22,3 +22,4 @@ stylelint.vscode-stylelint
 syler.sass-indented
 esbenp.prettier-vscode
 rust-lang.rust-analyzer
+bradlc.vscode-tailwindcss

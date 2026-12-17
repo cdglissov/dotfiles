@@ -59,7 +59,8 @@
     },
     "files.associations": {
         "*.jinja": "jinja",
-        "*.jinja2": "jinja"
+        "*.jinja2": "jinja",
+        "*.css": "tailwindcss"
     },
     "[rust]": {
         "editor.defaultFormatter": "rust-lang.rust-analyzer", 
