@@ -1,4 +1,4 @@
 - Install [JetBrain Nerd Font Mono](https://www.nerdfonts.com/font-downloads)
-- Run setup.sh
-- Paste .zshrc content to .zshrc
-- Add Starship theme to .config
+- Run `bash zsh/setup.sh` from the repository root.
+- Copy `zsh/.zshrc` to `~/.zshrc`.
+- Copy `zsh/.config/starship.toml` to `~/.config/starship.toml`.
