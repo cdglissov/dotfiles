@@ -66,3 +66,9 @@ az version
 
 echo ""
 echo "Installation complete!"
+
+# ==========================================
+# Herdr
+# ==========================================
+
+curl -fsSL https://herdr.dev/install.sh | sh
